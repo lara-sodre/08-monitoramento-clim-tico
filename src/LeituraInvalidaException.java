@@ -1,4 +1,6 @@
-package PACKAGE_NAME;
+public class LeituraInvalidaException extends Exception{
 
-public class LeituraInvalidaException {
+    public LeituraInvalidaException(int posicao, double temperatura){
+        super("Leitura inválida na posição "+posicao+ ": "+ temperatura + "°C");
+    }
 }
